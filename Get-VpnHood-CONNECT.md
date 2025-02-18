@@ -1,6 +1,6 @@
-<img src="https://github.com/vpnhood/VpnHood/wiki/images/vpnhood-connect-banner.webp" width="400"/>
+<img src="https://github.com/vpnhood/VpnHood/wiki/images/vpnhood-connect-banner.webp" width="400"/><br/>
 
-"VpnHood CONNECT!" is a standalone VPN app powered by the VpnHood engine. It provides access to official built-in VpnHood servers, which are ad-supported. You can also remove ads by subscribing. Unlike the VpnHood Client, this app does not allow you to add any server keys.
+"VpnHood! CONNECT" is a standalone VPN app powered by the VpnHood engine. It provides access to official built-in VpnHood servers, which are ad-supported. You can also remove ads by subscribing. Unlike the VpnHood Client, this app does not allow you to add any server keys.
 
 ➡️ Requirements: Android 6.0 (Marshmallow) or upper. Update Android System WebView if you see a blank white screen.
 
@@ -9,3 +9,8 @@
 ➡️ Use GitHub as an **alternative download** if you don't have access to Google Play.
 
 <a href="https://play.google.com/store/apps/details?id=com.vpnhood.connect.android"><img src="https://github.com/vpnhood/VpnHood/wiki/images/download-google-play.png" width="200"/></a>
+<a href="https://github.com/vpnhood/VpnHood.Client.Connect/releases/latest/download/VpnHoodConnect-android.apk"><img src="https://github.com/vpnhood/VpnHood/wiki/images/get-apk-on-github.png" width="200"></a>
+<a href="https://github.com/vpnhood/VpnHood.Client.Connect/releases/latest/download/VpnHoodConnect-win-x64.msi"><img src="https://github.com/vpnhood/VpnHood/wiki/images/download-win.png" width="200"/></a>
+
+
+
