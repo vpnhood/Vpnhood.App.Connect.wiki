@@ -1,8 +1,8 @@
-# VpnHood! CLIENT for Linux (Beta)
+# VpnHood! CONNECT for Linux (Beta)
 
 **Status:** Beta · **Interface:** Browser only · **CLI:** Not supported yet
 
-The Linux build of VpnHood Client is currently in **beta**. At this time, it **does not support command‑line usage**; a **web browser is required** to configure and use the client.
+The Linux build of VpnHood! CONNECT is currently in **beta**. At this time, it **does not support command‑line usage**; a **web browser is required** to configure and use the app.
 
 
 
@@ -17,16 +17,16 @@ sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood.App.Connect/rel
 **What this does:**
 
 * Fetches the **latest** Linux installer script from the VpnHood GitHub Releases page.
-* Runs the installer as **root** to set up the VpnHood Client and required components.
+* Runs the installer as **root** to set up the VpnHood! CONNECT and required components.
 * Prints a **local URL** for the browser-based interface when installation completes.
 
 > ℹ️ The command uses `wget`. If your system doesn't have it, install it via your distro's package manager (e.g., `apt`, `dnf`, `pacman`).
 
-## Using the Client (Browser UI)
+## Using the VpnHood! CONNECT (Browser UI)
 
 1. **Complete the install** using the command above.
 2. When the installer finishes, it will print a **local web address** (URL).
-3. **Open that URL in your browser** to access the VpnHood Client.
+3. **Open that URL in your browser** to access the VpnHood! CONNECT.
 4. Follow the on‑screen prompts to configure and connect.
 
 > ⚠️ **No CLI control yet.** All configuration and connection steps must be done in the browser UI until command‑line support is added.
