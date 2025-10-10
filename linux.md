@@ -45,6 +45,6 @@ sudo su -c "bash <( wget -qO- https://github.com/vpnhood/VpnHood.App.Connect/rel
 
 ## Feedback & Issues
 
-We welcome feedback during beta. Please report problems or suggestions here:
+We welcome feedback during beta. Please get in touch with us if you face any problems or have any suggestions here:
 
-* **GitHub Issues:** [https://github.com/vpnhood/VpnHood/issues/new/choose](https://github.com/vpnhood/VpnHood/issues/new/choose)
+[VpnHood support](https://www.vpnhood.com/contact-us)
