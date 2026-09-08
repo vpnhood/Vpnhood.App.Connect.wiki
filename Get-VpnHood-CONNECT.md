@@ -2,7 +2,7 @@
 
 "VpnHood! CONNECT" is a standalone VPN app powered by the VpnHood engine. It provides access to official built-in VpnHood servers, which are ad-supported. You can also remove ads by subscribing. Unlike the VpnHood Client, this app does not allow you to add any server keys.
 
-➡️ Requirements: Android 6.0 (Marshmallow) or upper. Update Android System WebView if you see a blank white screen.
+➡️ Requirements: Android 7.0 (Nougat) or upper. Update Android System WebView if you see a blank white screen.
 
 ➡️ Server Keys: VpnHood CONNECT has free built-in server keys; you can not add any server key.
 
