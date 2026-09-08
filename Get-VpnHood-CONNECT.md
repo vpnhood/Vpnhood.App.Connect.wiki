@@ -8,6 +8,8 @@
 
 ➡️ Apple devices: iOS or iPadOS 18.0 or upper (iPhone and iPad).
 
+➡️ Free servers: only the Android version has free ad-supported servers. The iOS, Windows and Linux versions require a [Premium](https://www.vpnhood.com/free-vpn/go-premium/) subscription.
+
 ➡️ Use GitHub as an **alternative download** if you don't have access to Google Play.
 
 <a href="https://play.google.com/store/apps/details?id=com.vpnhood.connect.android"><img src="https://github.com/vpnhood/VpnHood/wiki/images/download-google-play.png" width="200"/></a>
