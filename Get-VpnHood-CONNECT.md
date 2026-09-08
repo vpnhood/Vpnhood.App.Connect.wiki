@@ -6,10 +6,13 @@
 
 ➡️ Server Keys: VpnHood CONNECT has free built-in server keys; you can not add any server key.
 
+➡️ Apple devices: iOS or iPadOS 18.0 or upper (iPhone and iPad).
+
 ➡️ Use GitHub as an **alternative download** if you don't have access to Google Play.
 
 <a href="https://play.google.com/store/apps/details?id=com.vpnhood.connect.android"><img src="https://github.com/vpnhood/VpnHood/wiki/images/download-google-play.png" width="200"/></a>
 <a href="https://github.com/vpnhood/VpnHood.App.Connect/releases/latest/download/VpnHoodConnect-android.apk"><img src="https://github.com/vpnhood/VpnHood/wiki/images/get-apk-on-github.png" width="200"></a>
+<a href="https://apps.apple.com/app/id6788259880"><img src="https://github.com/vpnhood/VpnHood/wiki/images/download-app-store.png" width="200" alt="Download on the App Store"/></a>
 <a href="https://github.com/vpnhood/VpnHood.App.Connect/releases/latest/download/VpnHoodConnect-win-x64.msi"><img src="https://github.com/vpnhood/VpnHood/wiki/images/download-win.png" width="200"/></a>
 <a href="https://github.com/vpnhood/VpnHood.App.Connect/wiki/Install-VpnHood-Connect-for-Linux" width="180">
 <img width="200" alt="download-linux" src="https://github.com/user-attachments/assets/2820a32f-b426-4689-8a28-ad6f8f1ab7ee" />
